@@ -66,7 +66,7 @@ class MainActivity : ComponentActivity() {
                 Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.fromParts("package", packageName, null))
             )
         } catch (e: Exception) {
-            vm.postMessage("Open the headset Settings and choose Apps to change microphone access")
+            vm.postMessage("Open the headset Settings and allow da microphone access gng 💀")
         }
     }
 }
