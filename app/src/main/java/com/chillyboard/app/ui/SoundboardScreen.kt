@@ -243,7 +243,7 @@ private fun SoundPad(
             }
             Box {
                 TextButton(onClick = { menuOpen = true }) { Text("More", color = Chilly.DeepBlue) }
-                DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }, containerColor = Color.White) {
+                DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }, modifier = Modifier.background(Color.White)) {
                     DropdownMenuItem(text = { Text("Rename") }, onClick = { menuOpen = false; onRename() })
                     DropdownMenuItem(text = { Text("Set shortcut") }, onClick = { menuOpen = false; onShortcut() })
                     if (entry.shortcutKeyCode != 0) {
